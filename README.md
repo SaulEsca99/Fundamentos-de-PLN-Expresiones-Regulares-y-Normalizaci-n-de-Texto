@@ -1,7 +1,6 @@
 # Práctica 1: Fundamentos de PLN: Expresiones Regulares y Normalización de Texto
 
 **Autor:** Escamilla Lazcano Saúl
-**Grupo:** 5BV1
 **Carrera:** Ingeniería en Inteligencia Artificial
 
 [![Python](https://img.shields.io/badge/Python-3.x-blue.svg)](https://www.python.org/)
